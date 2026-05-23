@@ -1,0 +1,6 @@
+@echo off
+echo Installing dependencies...
+pip install -r requirements.txt -q
+echo Starting Label Printer...
+python server.py
+pause

@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip show *)",
+      "Bash(findstr \"Name\\\\|not found\")",
+      "Bash(pip install *)",
+      "Bash(cmd /c build_exe.bat)",
+      "Bash(pyinstaller --onefile --noconsole --hidden-import=win32print --hidden-import=win32api --hidden-import=win32con --hidden-import=win32security --hidden-import=pywintypes --name \"LabelPrinter\" server.py)",
+      "Bash(pyinstaller --onefile --hidden-import=win32print --hidden-import=win32api --hidden-import=win32con --hidden-import=win32security --hidden-import=pywintypes --name \"LabelPrinter\" server.py)",
+      "Bash(taskkill /f /im LabelPrinter.exe)"
+    ]
+  }
+}
